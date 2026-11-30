@@ -115,3 +115,139 @@ button {
     flex-direction: column;
   }
 }
+
+.auth-box {
+  max-width: 450px;
+  background: white;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px #00000015;
+  text-align: center;
+}
+.app.dark .auth-box {
+  background: #16213e;
+}
+.auth-box h2 {
+  color: #6c5ce7;
+  margin-bottom: 8px;
+}
+.auth-box p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+.auth-box input,
+.auth-box select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.full-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #00b894;
+  font-size: 16px;
+}
+.link {
+  color: #6c5ce7;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.back-btn {
+  background: #ddd;
+  color: #333;
+  margin-top: 12px;
+  width: 100%;
+}
+.demo {
+  font-size: 12px;
+  color: gray;
+  margin-top: 15px;
+}
+.auth-box {
+  max-width: 450px;
+  background: white;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px #00000015;
+  text-align: center;
+}
+.app.dark .auth-box {
+  background: #16213e;
+}
+.auth-box h2 {
+  color: #6c5ce7;
+  margin-bottom: 8px;
+}
+.auth-box p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+.auth-box input,
+.auth-box select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.full-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #00b894;
+  font-size: 16px;
+}
+.link {
+  color: #6c5ce7;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.back-btn {
+  background: #ddd;
+  color: #333;
+  margin-top: 12px;
+  width: 100%;
+}
+.demo-box {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 15px;
+  text-align: left;
+}
+.app.dark .demo-box {
+  background: #1a1a2e;
+}
+.stats {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+.stat-card {
+  flex: 1;
+  min-width: 140px;
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 10px #00000010;
+}
+.app.dark .stat-card {
+  background: #16213e;
+}
+.stat-card h2 {
+  color: #6c5ce7;
+  font-size: 32px;
+}
+.delete-btn {
+  background: #ff4757;
+  margin-left: 8px;
+}
